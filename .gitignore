@@ -1,0 +1,28 @@
+# secrets: API keys live only in .env on your own computer
+.env
+.env.*
+!.env.example
+
+# your library, uploads, caches and backups
+data/
+outputs/
+
+# Python and tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+ukenv/
+.pytest_cache/
+*.egg-info/
+
+# editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# never upload zips or archives: older ones contain .env with real keys
+*.zip
+*.7z
+*.rar

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UK MCQ Studio: multiple-choice questions for UK classrooms</title>
+<meta name="description" content="Create multiple-choice questions from a PDF, any subject or the National Curriculum for England, Years 1 to 13. Every question is checked before it is marked ready.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%231F6F5C%27/%3E%3Cpath d=%27M9 15l5 5 9-10%27 stroke=%27white%27 stroke-width=%273.5%27 fill=%27none%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3Crect x=%276%27 y=%2725%27 width=%2720%27 height=%273%27 rx=%271.5%27 fill=%27%23FFD84D%27/%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar no-print">
+  <div class="topbar-in">
+    <a class="brand" href="#/" aria-label="UK MCQ Studio home"><span class="mark" aria-hidden="true">&#10003;</span><span>UK MCQ Studio</span></a>
+    <nav class="mainnav" id="mainnav" aria-label="Main">
+      <a href="#/new" data-nav="new">Create</a>
+      <a href="#/library" data-nav="library">Library</a>
+      <a href="#/how" data-nav="how">How it works</a>
+      <a href="#/quality" data-nav="quality">Quality</a>
+      <a href="#/status" data-nav="status">Status</a>
+    </nav>
+    <div class="topright">
+      <a class="statuslink" href="#/status" id="statuslink" title="Model provider status"><span class="sdot" id="sdot"></span><span id="stext">Checking</span></a>
+      <button class="themebtn" id="themebtn" type="button" aria-label="Switch between light and dark mode" title="Switch theme"></button>
+      <a class="btn small" href="#/new">Create questions</a>
+      <button class="themebtn menubtn" id="menubtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainnav">&#9776;</button>
+    </div>
+  </div>
+</header>
+<div id="routebar" class="routebar" aria-hidden="true"></div>
+<main id="main" tabindex="-1"></main>
+<footer class="foot no-print">
+  <div class="foot-in">
+    <div>
+      <a class="brand" href="#/"><span class="mark" aria-hidden="true">&#10003;</span><span>UK MCQ Studio</span></a>
+      <p>Multiple-choice questions for teachers and students, from your own material or the National Curriculum for England.</p>
+    </div>
+    <div><h4>Product</h4><ul><li><a href="#/new">Create questions</a></li><li><a href="#/library">Library</a></li><li><a href="#/status">Status</a></li></ul></div>
+    <div><h4>Learn</h4><ul><li><a href="#/how">How it works</a></li><li><a href="#/privacy">Your data</a></li></ul></div>
+    <p class="legal">Independent tool. Not affiliated with or endorsed by the Department for Education. Curriculum text is from the National Curriculum for England on GOV.UK, published under the Open Government Licence. AI-verified questions can still contain mistakes: please read them before you use them.</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/app.js"></script>
+</body>
+</html>
